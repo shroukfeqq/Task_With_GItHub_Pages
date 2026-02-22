@@ -1,0 +1,68 @@
+.paragraph p 
+{
+   color: black ;
+    text-align: center;
+}
+.boxes{
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+}
+.boxes div {
+background-color: black;
+color:white ;
+width: 20%;
+margin:2%;
+display: inline-block;
+height: 120px;
+/* text-align: center; */
+line-height: 120px;
+opacity: .8;
+}
+.a1{
+text-decoration: none;
+color: orange;
+float: right;
+margin-right: 50px;
+}
+.clear{
+    clear:both;
+}
+
+.container section div,h3{
+display: inline-block;
+}
+.container section .dd{
+    background-color: black;
+   color: white;
+   font-size: 12px;
+   width:50px;
+   height: 50px;
+   text-align: center;
+   line-height: 25px;
+vertical-align: top;
+}
+.container section h3,p{
+    color: grey;
+   
+}
+.container section a{
+ text-decoration: none;
+ color: orange;
+ float: right;
+   margin-right: 20px;
+}
+.container section {
+    display: inline-block;
+    
+    width: 20%;
+   margin: 2%;
+   
+}
+.container{
+    text-align: center;
+}
+.clear2{
+    clear: both;
+}
+
